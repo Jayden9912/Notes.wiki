@@ -1,3 +1,4 @@
+# Push changes to github
 1. Add untracked file(optional)
 ```
 git add .
@@ -12,4 +13,9 @@ git commit -m [your_message]
 ```
 git pull origin feature-branch
 git push origin feature-branch
+```
+
+# Reverse git merge
+```
+git reset --merge HEAD~1
 ```
