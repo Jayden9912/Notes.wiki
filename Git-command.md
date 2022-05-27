@@ -15,7 +15,23 @@ git pull origin feature-branch
 git push origin feature-branch
 ```
 
-# Reverse git merge
+# Reverse git merge (not sure of the hash from the last merge)
 ```
 git reset --merge HEAD~1
+```
+*using --hard instead of --merge will remove any uncommitted changes.
+
+# Reverse git merge (know the hash from the last merge)
+```
+git reset --merge previous-commit
+```
+*using --hard instead of --merge will remove any uncommitted changes.
+
+# Check the hash for every commit by checking the log
+```
+git log
+```
+or
+```
+git reflog
 ```
