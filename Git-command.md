@@ -27,7 +27,7 @@ git reset --merge previous-commit
 ```
 *using --hard instead of --merge will remove any uncommitted changes.
 
-# Check the hash for every commit by checking the log
+# Checking log
 ```
 git log
 ```
