@@ -35,3 +35,17 @@ or
 ```
 git reflog
 ```
+
+# Check the local repository file system
+```
+git fsck
+```
+*fsck = file system check
+*Dangling blob = A change that made it to the staging area/index, but never got committed. 
+*Dangling commit = A commit that isn’t directly linked to by any child commit, branch, tag or other reference.
+
+# Cleanup unnecessary files and optimize the local repository
+```
+git prune
+git gc
+```
